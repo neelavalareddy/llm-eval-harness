@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalharness"
+version = "0.1.0"
+description = "Offline-first LLM eval / prompt-regression harness with paired A/B statistics"
+requires-python = ">=3.10"
+# Deliberately zero runtime dependencies: stdlib only, so it runs in any CI
+# image with a Python interpreter and never breaks on a dependency bump.
+dependencies = []
+
+[project.scripts]
+evalharness = "evalharness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

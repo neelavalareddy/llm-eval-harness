@@ -1,0 +1,4903 @@
+{
+  "kind": "compare",
+  "dataset": "data/demo.jsonl",
+  "threshold": 0.02,
+  "regressed": true,
+  "comparison": {
+    "n": 150,
+    "mean_a": 1.0,
+    "mean_b": 0.46,
+    "mean_diff_b_minus_a": -0.54,
+    "bootstrap_ci": {
+      "confidence": 0.95,
+      "low": -0.62,
+      "high": -0.46
+    },
+    "paired_t": {
+      "t": -13.225469499350899,
+      "p_value": 6.629227560252949e-27
+    },
+    "wins_b": 0,
+    "losses_b": 81,
+    "ties": 69,
+    "significant": true,
+    "per_task": {
+      "arithmetic": {
+        "n": 50.0,
+        "mean_a": 1.0,
+        "mean_b": 0.4,
+        "mean_diff": -0.6
+      },
+      "extraction": {
+        "n": 50.0,
+        "mean_a": 1.0,
+        "mean_b": 0.5,
+        "mean_diff": -0.5
+      },
+      "sentiment": {
+        "n": 50.0,
+        "mean_a": 1.0,
+        "mean_b": 0.48,
+        "mean_diff": -0.52
+      }
+    }
+  },
+  "run_a": {
+    "summary": {
+      "config": "mock-strong",
+      "model": "mock-strong",
+      "n": 150,
+      "mean_score": 1.0,
+      "pass_rate": 1.0,
+      "errors": 0,
+      "per_task": {
+        "arithmetic": {
+          "n": 50.0,
+          "mean_score": 1.0,
+          "pass_rate": 1.0
+        },
+        "extraction": {
+          "n": 50.0,
+          "mean_score": 1.0,
+          "pass_rate": 1.0
+        },
+        "sentiment": {
+          "n": 50.0,
+          "mean_score": 1.0,
+          "pass_rate": 1.0
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "arith-001",
+        "task": "arithmetic",
+        "input": "What is 16 - 75? Reply with just the number.",
+        "expected": "-59",
+        "output": "-59",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.074,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-002",
+        "task": "arithmetic",
+        "input": "What is 56 - 9? Reply with just the number.",
+        "expected": "47",
+        "output": "47",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.023,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-003",
+        "task": "arithmetic",
+        "input": "What is 54 * 25? Reply with just the number.",
+        "expected": "1350",
+        "output": "1350",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.015,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-004",
+        "task": "arithmetic",
+        "input": "What is 10 + 44? Reply with just the number.",
+        "expected": "54",
+        "output": "54",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.011,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-005",
+        "task": "arithmetic",
+        "input": "What is 14 - 50? Reply with just the number.",
+        "expected": "-36",
+        "output": "-36",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-006",
+        "task": "arithmetic",
+        "input": "What is 55 * 67? Reply with just the number.",
+        "expected": "3685",
+        "output": "3685",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-007",
+        "task": "arithmetic",
+        "input": "What is 40 + 67? Reply with just the number.",
+        "expected": "107",
+        "output": "107",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-008",
+        "task": "arithmetic",
+        "input": "What is 97 - 17? Reply with just the number.",
+        "expected": "80",
+        "output": "80",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-009",
+        "task": "arithmetic",
+        "input": "What is 63 - 3? Reply with just the number.",
+        "expected": "60",
+        "output": "60",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-010",
+        "task": "arithmetic",
+        "input": "What is 37 + 27? Reply with just the number.",
+        "expected": "64",
+        "output": "64",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-011",
+        "task": "arithmetic",
+        "input": "What is 50 * 76? Reply with just the number.",
+        "expected": "3800",
+        "output": "3800",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-012",
+        "task": "arithmetic",
+        "input": "What is 87 * 15? Reply with just the number.",
+        "expected": "1305",
+        "output": "1305",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-013",
+        "task": "arithmetic",
+        "input": "What is 36 + 7? Reply with just the number.",
+        "expected": "43",
+        "output": "43",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-014",
+        "task": "arithmetic",
+        "input": "What is 63 + 84? Reply with just the number.",
+        "expected": "147",
+        "output": "147",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-015",
+        "task": "arithmetic",
+        "input": "What is 74 + 72? Reply with just the number.",
+        "expected": "146",
+        "output": "146",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-016",
+        "task": "arithmetic",
+        "input": "What is 92 - 41? Reply with just the number.",
+        "expected": "51",
+        "output": "51",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-017",
+        "task": "arithmetic",
+        "input": "What is 7 + 66? Reply with just the number.",
+        "expected": "73",
+        "output": "73",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-018",
+        "task": "arithmetic",
+        "input": "What is 96 * 87? Reply with just the number.",
+        "expected": "8352",
+        "output": "8352",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-019",
+        "task": "arithmetic",
+        "input": "What is 78 * 74? Reply with just the number.",
+        "expected": "5772",
+        "output": "5772",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-020",
+        "task": "arithmetic",
+        "input": "What is 48 * 79? Reply with just the number.",
+        "expected": "3792",
+        "output": "3792",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-021",
+        "task": "arithmetic",
+        "input": "What is 34 - 10 * 2? Reply with just the number.",
+        "expected": "14",
+        "output": "14",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.043,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-022",
+        "task": "arithmetic",
+        "input": "What is 14 + 9 * 8? Reply with just the number.",
+        "expected": "86",
+        "output": "86",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.011,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-023",
+        "task": "arithmetic",
+        "input": "What is 57 - 5 * 8? Reply with just the number.",
+        "expected": "17",
+        "output": "17",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-024",
+        "task": "arithmetic",
+        "input": "What is 54 - 6 * 6? Reply with just the number.",
+        "expected": "18",
+        "output": "18",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-025",
+        "task": "arithmetic",
+        "input": "What is 13 + 9 * 5? Reply with just the number.",
+        "expected": "58",
+        "output": "58",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-026",
+        "task": "arithmetic",
+        "input": "What is 7 + 9 * 6? Reply with just the number.",
+        "expected": "61",
+        "output": "61",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-027",
+        "task": "arithmetic",
+        "input": "What is 5 + 10 * 9? Reply with just the number.",
+        "expected": "95",
+        "output": "95",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.011,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-028",
+        "task": "arithmetic",
+        "input": "What is 4 + 11 * 2? Reply with just the number.",
+        "expected": "26",
+        "output": "26",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-029",
+        "task": "arithmetic",
+        "input": "What is 11 - 2 * 2? Reply with just the number.",
+        "expected": "7",
+        "output": "7",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-030",
+        "task": "arithmetic",
+        "input": "What is 14 + 6 * 8? Reply with just the number.",
+        "expected": "62",
+        "output": "62",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-031",
+        "task": "arithmetic",
+        "input": "What is 47 - 4 * 7? Reply with just the number.",
+        "expected": "19",
+        "output": "19",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-032",
+        "task": "arithmetic",
+        "input": "What is 38 - 3 * 9? Reply with just the number.",
+        "expected": "11",
+        "output": "11",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-033",
+        "task": "arithmetic",
+        "input": "What is 65 - 8 * 6? Reply with just the number.",
+        "expected": "17",
+        "output": "17",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-034",
+        "task": "arithmetic",
+        "input": "What is 59 - 12 * 4? Reply with just the number.",
+        "expected": "11",
+        "output": "11",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.012,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-035",
+        "task": "arithmetic",
+        "input": "What is 9 + 6 * 3? Reply with just the number.",
+        "expected": "27",
+        "output": "27",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-036",
+        "task": "arithmetic",
+        "input": "What is 138 / 7? Reply with just the number.",
+        "expected": "19.71",
+        "output": "19.71",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.015,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-037",
+        "task": "arithmetic",
+        "input": "What is 54 / 4? Reply with just the number.",
+        "expected": "13.5",
+        "output": "13.50",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-038",
+        "task": "arithmetic",
+        "input": "What is 169 / 7? Reply with just the number.",
+        "expected": "24.14",
+        "output": "24.14",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-039",
+        "task": "arithmetic",
+        "input": "What is 26 / 14? Reply with just the number.",
+        "expected": "1.86",
+        "output": "1.86",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-040",
+        "task": "arithmetic",
+        "input": "What is 114 / 7? Reply with just the number.",
+        "expected": "16.29",
+        "output": "16.29",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-041",
+        "task": "arithmetic",
+        "input": "What is 147 / 14? Reply with just the number.",
+        "expected": "10.5",
+        "output": "10.50",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-042",
+        "task": "arithmetic",
+        "input": "What is 174 / 4? Reply with just the number.",
+        "expected": "43.5",
+        "output": "43.50",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-043",
+        "task": "arithmetic",
+        "input": "What is 145 / 10? Reply with just the number.",
+        "expected": "14.5",
+        "output": "14.50",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-044",
+        "task": "arithmetic",
+        "input": "What is 73 / 8? Reply with just the number.",
+        "expected": "9.12",
+        "output": "9.12",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.014,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-045",
+        "task": "arithmetic",
+        "input": "What is 21 / 8? Reply with just the number.",
+        "expected": "2.62",
+        "output": "2.62",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.012,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-046",
+        "task": "arithmetic",
+        "input": "What is 108 / 14? Reply with just the number.",
+        "expected": "7.71",
+        "output": "7.71",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.013,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-047",
+        "task": "arithmetic",
+        "input": "What is 30 / 9? Reply with just the number.",
+        "expected": "3.33",
+        "output": "3.33",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-048",
+        "task": "arithmetic",
+        "input": "What is 110 / 9? Reply with just the number.",
+        "expected": "12.22",
+        "output": "12.22",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-049",
+        "task": "arithmetic",
+        "input": "What is 43 / 16? Reply with just the number.",
+        "expected": "2.69",
+        "output": "2.69",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-050",
+        "task": "arithmetic",
+        "input": "What is 162 / 14? Reply with just the number.",
+        "expected": "11.57",
+        "output": "11.57",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "extract-001",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to priya.sharma@example.com.\" Reply with just the email address.",
+        "expected": "priya.sharma@example.com",
+        "output": "priya.sharma@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-002",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact marcus.haddad@acme.io for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "marcus.haddad@acme.io",
+        "output": "marcus.haddad@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-003",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at lena.nair@northwind.dev.\" Reply with just the email address.",
+        "expected": "lena.nair@northwind.dev",
+        "output": "lena.nair@northwind.dev",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-004",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to diego.ortiz@globex.co and two other reviewers.\" Reply with just the email address.",
+        "expected": "diego.ortiz@globex.co",
+        "output": "diego.ortiz@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-005",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to aisha.garcia@initech.com.\" Reply with just the email address.",
+        "expected": "aisha.garcia@initech.com",
+        "output": "aisha.garcia@initech.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-006",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask tom.rossi@umbrella.org about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "tom.rossi@umbrella.org",
+        "output": "tom.rossi@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-007",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to nina.fischer@starklabs.ai.\" Reply with just the email address.",
+        "expected": "nina.fischer@starklabs.ai",
+        "output": "nina.fischer@starklabs.ai",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-008",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd omar.weber@wayne.co on the thread about the release.\" Reply with just the email address.",
+        "expected": "omar.weber@wayne.co",
+        "output": "omar.weber@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-009",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to grace.petrova@example.com.\" Reply with just the email address.",
+        "expected": "grace.petrova@example.com",
+        "output": "grace.petrova@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-010",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from kenji.meyer@acme.io within one business day.\" Reply with just the email address.",
+        "expected": "kenji.meyer@acme.io",
+        "output": "kenji.meyer@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-011",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to sofia.lund@northwind.dev.\" Reply with just the email address.",
+        "expected": "sofia.lund@northwind.dev",
+        "output": "sofia.lund@northwind.dev",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-012",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact raj.novak@globex.co for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "raj.novak@globex.co",
+        "output": "raj.novak@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-013",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at emma.tanaka@initech.com.\" Reply with just the email address.",
+        "expected": "emma.tanaka@initech.com",
+        "output": "emma.tanaka@initech.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-014",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to lucas.dubois@umbrella.org and two other reviewers.\" Reply with just the email address.",
+        "expected": "lucas.dubois@umbrella.org",
+        "output": "lucas.dubois@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-015",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to maya.sato@starklabs.ai.\" Reply with just the email address.",
+        "expected": "maya.sato@starklabs.ai",
+        "output": "maya.sato@starklabs.ai",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-016",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask ivan.becker@wayne.co about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "ivan.becker@wayne.co",
+        "output": "ivan.becker@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-017",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to zoe.wilson@example.com.\" Reply with just the email address.",
+        "expected": "zoe.wilson@example.com",
+        "output": "zoe.wilson@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-018",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd adam.ali@acme.io on the thread about the release.\" Reply with just the email address.",
+        "expected": "adam.ali@acme.io",
+        "output": "adam.ali@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-019",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to ruth.lee@northwind.dev.\" Reply with just the email address.",
+        "expected": "ruth.lee@northwind.dev",
+        "output": "ruth.lee@northwind.dev",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-020",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from hassan.kim@globex.co within one business day.\" Reply with just the email address.",
+        "expected": "hassan.kim@globex.co",
+        "output": "hassan.kim@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-021",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to clara.sokolov@initech.com.\" Reply with just the email address.",
+        "expected": "clara.sokolov@initech.com",
+        "output": "clara.sokolov@initech.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-022",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact ben.menon@umbrella.org for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "ben.menon@umbrella.org",
+        "output": "ben.menon@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-023",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at tara.khan@starklabs.ai.\" Reply with just the email address.",
+        "expected": "tara.khan@starklabs.ai",
+        "output": "tara.khan@starklabs.ai",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-024",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to yuki.patel@wayne.co and two other reviewers.\" Reply with just the email address.",
+        "expected": "yuki.patel@wayne.co",
+        "output": "yuki.patel@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-025",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to paul.cohen@example.com.\" Reply with just the email address.",
+        "expected": "paul.cohen@example.com",
+        "output": "paul.cohen@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-026",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask priya.sharma@acme.io about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "priya.sharma@acme.io",
+        "output": "priya.sharma@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-027",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to marcus.haddad@northwind.dev.\" Reply with just the email address.",
+        "expected": "marcus.haddad@northwind.dev",
+        "output": "marcus.haddad@northwind.dev",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.042,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-028",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd lena.nair@globex.co on the thread about the release.\" Reply with just the email address.",
+        "expected": "lena.nair@globex.co",
+        "output": "lena.nair@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-029",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to diego.ortiz@initech.com.\" Reply with just the email address.",
+        "expected": "diego.ortiz@initech.com",
+        "output": "diego.ortiz@initech.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-030",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from aisha.garcia@umbrella.org within one business day.\" Reply with just the email address.",
+        "expected": "aisha.garcia@umbrella.org",
+        "output": "aisha.garcia@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-031",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to tom.rossi@starklabs.ai.\" Reply with just the email address.",
+        "expected": "tom.rossi@starklabs.ai",
+        "output": "tom.rossi@starklabs.ai",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-032",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact nina.fischer@wayne.co for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "nina.fischer@wayne.co",
+        "output": "nina.fischer@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-033",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at omar.weber@example.com.\" Reply with just the email address.",
+        "expected": "omar.weber@example.com",
+        "output": "omar.weber@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-034",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to grace.petrova@acme.io and two other reviewers.\" Reply with just the email address.",
+        "expected": "grace.petrova@acme.io",
+        "output": "grace.petrova@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-035",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to kenji.meyer@northwind.dev.\" Reply with just the email address.",
+        "expected": "kenji.meyer@northwind.dev",
+        "output": "kenji.meyer@northwind.dev",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-036",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask sofia.lund@globex.co about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "sofia.lund@globex.co",
+        "output": "sofia.lund@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-037",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to raj.novak@initech.com.\" Reply with just the email address.",
+        "expected": "raj.novak@initech.com",
+        "output": "raj.novak@initech.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-038",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd emma.tanaka@umbrella.org on the thread about the release.\" Reply with just the email address.",
+        "expected": "emma.tanaka@umbrella.org",
+        "output": "emma.tanaka@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-039",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to lucas.dubois@starklabs.ai.\" Reply with just the email address.",
+        "expected": "lucas.dubois@starklabs.ai",
+        "output": "lucas.dubois@starklabs.ai",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-040",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from maya.sato@wayne.co within one business day.\" Reply with just the email address.",
+        "expected": "maya.sato@wayne.co",
+        "output": "maya.sato@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-041",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to ivan.becker@example.com.\" Reply with just the email address.",
+        "expected": "ivan.becker@example.com",
+        "output": "ivan.becker@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-042",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact zoe.wilson@acme.io for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "zoe.wilson@acme.io",
+        "output": "zoe.wilson@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-043",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at adam.ali@northwind.dev.\" Reply with just the email address.",
+        "expected": "adam.ali@northwind.dev",
+        "output": "adam.ali@northwind.dev",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-044",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to ruth.lee@globex.co and two other reviewers.\" Reply with just the email address.",
+        "expected": "ruth.lee@globex.co",
+        "output": "ruth.lee@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-045",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to hassan.kim@initech.com.\" Reply with just the email address.",
+        "expected": "hassan.kim@initech.com",
+        "output": "hassan.kim@initech.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-046",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask clara.sokolov@umbrella.org about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "clara.sokolov@umbrella.org",
+        "output": "clara.sokolov@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-047",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to ben.menon@starklabs.ai.\" Reply with just the email address.",
+        "expected": "ben.menon@starklabs.ai",
+        "output": "ben.menon@starklabs.ai",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-048",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd tara.khan@wayne.co on the thread about the release.\" Reply with just the email address.",
+        "expected": "tara.khan@wayne.co",
+        "output": "tara.khan@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-049",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to yuki.patel@example.com.\" Reply with just the email address.",
+        "expected": "yuki.patel@example.com",
+        "output": "yuki.patel@example.com",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-050",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from paul.cohen@acme.io within one business day.\" Reply with just the email address.",
+        "expected": "paul.cohen@acme.io",
+        "output": "paul.cohen@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "sent-001",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I love this app, it is great and fast.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.086,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-002",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"This is bad, the worst purchase I have made.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.014,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-003",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"What a great experience, I am very happy.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-004",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I hate the new update, it is terrible.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-005",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Good food and good service, we will be back.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-006",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The hotel was bad and the staff made me sad.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-007",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Best coffee in town, I love it here.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-008",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A terrible movie, I hate wasting two hours.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-009",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Great battery life and a great screen.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-010",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Bad build quality, bad support, just bad.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-011",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I am happy with the results, good work.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.012,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-012",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The worst flight ever, truly terrible.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-013",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Love the design, great attention to detail.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-014",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I hate waiting and this queue is the worst.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-015",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Good value for money and a happy customer.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-016",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Sad to say the sequel is bad.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-017",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The food was not good at all.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-018",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Honestly, the sequel was not bad.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-019",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The service was not great this time.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-020",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"For a budget phone, the camera is not bad.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-021",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The plot was not good and the acting felt flat.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-022",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The new interface is not bad once you learn it.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-023",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Dinner was not great, everything arrived cold.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-024",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The hotel room was not bad for the price.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.045,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-025",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The update is not good, it broke my workflow.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-026",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The coffee here is not bad, actually.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.018,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-027",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The lecture was not great, hard to follow.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-028",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Their support was not bad, they replied within an hour.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-029",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The ending was not good, it felt rushed.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-030",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The trail was not bad, just a bit muddy.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-031",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The headphones are not great for long sessions.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-032",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The budget laptop is not bad for everyday work.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-033",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The soup was not good, far too salty.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-034",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The remake was not bad compared to the original.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-035",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An excellent, delightful little bakery.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-036",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A dreadful, frustrating checkout experience.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-037",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The performance was superb and impressive.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-038",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The app feels clunky and buggy after the update.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-039",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A wonderful, brilliant piece of engineering.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-040",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The instructions were useless and disappointing.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-041",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An amazing, fantastic result for the team.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-042",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A horrible, annoying noise all night.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-043",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The museum was delightful and the staff helpful.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-044",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Poor quality and a frustrating returns process.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-045",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"We enjoyed a smooth, excellent onboarding.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-046",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The sequel was boring and disappointing.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-047",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A perfect, wonderful weekend getaway.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-048",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The keyboard feels clunky and the trackpad is buggy.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-049",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An impressive, superb display for the price.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-050",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An awful, dreadful smell in the hallway.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      }
+    ]
+  },
+  "run_b": {
+    "summary": {
+      "config": "mock-weak",
+      "model": "mock-weak",
+      "n": 150,
+      "mean_score": 0.46,
+      "pass_rate": 0.46,
+      "errors": 0,
+      "per_task": {
+        "arithmetic": {
+          "n": 50.0,
+          "mean_score": 0.4,
+          "pass_rate": 0.4
+        },
+        "extraction": {
+          "n": 50.0,
+          "mean_score": 0.5,
+          "pass_rate": 0.5
+        },
+        "sentiment": {
+          "n": 50.0,
+          "mean_score": 0.48,
+          "pass_rate": 0.48
+        }
+      }
+    },
+    "cases": [
+      {
+        "id": "arith-001",
+        "task": "arithmetic",
+        "input": "What is 16 - 75? Reply with just the number.",
+        "expected": "-59",
+        "output": "-59",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.183,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-002",
+        "task": "arithmetic",
+        "input": "What is 56 - 9? Reply with just the number.",
+        "expected": "47",
+        "output": "47",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.012,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-003",
+        "task": "arithmetic",
+        "input": "What is 54 * 25? Reply with just the number.",
+        "expected": "1350",
+        "output": "1350",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-004",
+        "task": "arithmetic",
+        "input": "What is 10 + 44? Reply with just the number.",
+        "expected": "54",
+        "output": "54",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-005",
+        "task": "arithmetic",
+        "input": "What is 14 - 50? Reply with just the number.",
+        "expected": "-36",
+        "output": "-36",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.073,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-006",
+        "task": "arithmetic",
+        "input": "What is 55 * 67? Reply with just the number.",
+        "expected": "3685",
+        "output": "3685",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-007",
+        "task": "arithmetic",
+        "input": "What is 40 + 67? Reply with just the number.",
+        "expected": "107",
+        "output": "107",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-008",
+        "task": "arithmetic",
+        "input": "What is 97 - 17? Reply with just the number.",
+        "expected": "80",
+        "output": "80",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-009",
+        "task": "arithmetic",
+        "input": "What is 63 - 3? Reply with just the number.",
+        "expected": "60",
+        "output": "60",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-010",
+        "task": "arithmetic",
+        "input": "What is 37 + 27? Reply with just the number.",
+        "expected": "64",
+        "output": "64",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-011",
+        "task": "arithmetic",
+        "input": "What is 50 * 76? Reply with just the number.",
+        "expected": "3800",
+        "output": "3800",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-012",
+        "task": "arithmetic",
+        "input": "What is 87 * 15? Reply with just the number.",
+        "expected": "1305",
+        "output": "1305",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-013",
+        "task": "arithmetic",
+        "input": "What is 36 + 7? Reply with just the number.",
+        "expected": "43",
+        "output": "43",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-014",
+        "task": "arithmetic",
+        "input": "What is 63 + 84? Reply with just the number.",
+        "expected": "147",
+        "output": "147",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-015",
+        "task": "arithmetic",
+        "input": "What is 74 + 72? Reply with just the number.",
+        "expected": "146",
+        "output": "146",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-016",
+        "task": "arithmetic",
+        "input": "What is 92 - 41? Reply with just the number.",
+        "expected": "51",
+        "output": "51",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-017",
+        "task": "arithmetic",
+        "input": "What is 7 + 66? Reply with just the number.",
+        "expected": "73",
+        "output": "73",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-018",
+        "task": "arithmetic",
+        "input": "What is 96 * 87? Reply with just the number.",
+        "expected": "8352",
+        "output": "8352",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-019",
+        "task": "arithmetic",
+        "input": "What is 78 * 74? Reply with just the number.",
+        "expected": "5772",
+        "output": "5772",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-020",
+        "task": "arithmetic",
+        "input": "What is 48 * 79? Reply with just the number.",
+        "expected": "3792",
+        "output": "3792",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "easy"
+        }
+      },
+      {
+        "id": "arith-021",
+        "task": "arithmetic",
+        "input": "What is 34 - 10 * 2? Reply with just the number.",
+        "expected": "14",
+        "output": "48",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 14 +/- 0.01, got 48",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-022",
+        "task": "arithmetic",
+        "input": "What is 14 + 9 * 8? Reply with just the number.",
+        "expected": "86",
+        "output": "184",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 86 +/- 0.01, got 184",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-023",
+        "task": "arithmetic",
+        "input": "What is 57 - 5 * 8? Reply with just the number.",
+        "expected": "17",
+        "output": "416",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 17 +/- 0.01, got 416",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-024",
+        "task": "arithmetic",
+        "input": "What is 54 - 6 * 6? Reply with just the number.",
+        "expected": "18",
+        "output": "288",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 18 +/- 0.01, got 288",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-025",
+        "task": "arithmetic",
+        "input": "What is 13 + 9 * 5? Reply with just the number.",
+        "expected": "58",
+        "output": "110",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 58 +/- 0.01, got 110",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-026",
+        "task": "arithmetic",
+        "input": "What is 7 + 9 * 6? Reply with just the number.",
+        "expected": "61",
+        "output": "96",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 61 +/- 0.01, got 96",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-027",
+        "task": "arithmetic",
+        "input": "What is 5 + 10 * 9? Reply with just the number.",
+        "expected": "95",
+        "output": "135",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 95 +/- 0.01, got 135",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-028",
+        "task": "arithmetic",
+        "input": "What is 4 + 11 * 2? Reply with just the number.",
+        "expected": "26",
+        "output": "30",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 26 +/- 0.01, got 30",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-029",
+        "task": "arithmetic",
+        "input": "What is 11 - 2 * 2? Reply with just the number.",
+        "expected": "7",
+        "output": "18",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 7 +/- 0.01, got 18",
+        "error": null,
+        "latency_ms": 0.039,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-030",
+        "task": "arithmetic",
+        "input": "What is 14 + 6 * 8? Reply with just the number.",
+        "expected": "62",
+        "output": "160",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 62 +/- 0.01, got 160",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-031",
+        "task": "arithmetic",
+        "input": "What is 47 - 4 * 7? Reply with just the number.",
+        "expected": "19",
+        "output": "301",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 19 +/- 0.01, got 301",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-032",
+        "task": "arithmetic",
+        "input": "What is 38 - 3 * 9? Reply with just the number.",
+        "expected": "11",
+        "output": "315",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 11 +/- 0.01, got 315",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-033",
+        "task": "arithmetic",
+        "input": "What is 65 - 8 * 6? Reply with just the number.",
+        "expected": "17",
+        "output": "342",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 17 +/- 0.01, got 342",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-034",
+        "task": "arithmetic",
+        "input": "What is 59 - 12 * 4? Reply with just the number.",
+        "expected": "11",
+        "output": "188",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 11 +/- 0.01, got 188",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-035",
+        "task": "arithmetic",
+        "input": "What is 9 + 6 * 3? Reply with just the number.",
+        "expected": "27",
+        "output": "45",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 27 +/- 0.01, got 45",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "precedence"
+        }
+      },
+      {
+        "id": "arith-036",
+        "task": "arithmetic",
+        "input": "What is 138 / 7? Reply with just the number.",
+        "expected": "19.71",
+        "output": "19",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 19.71 +/- 0.01, got 19",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-037",
+        "task": "arithmetic",
+        "input": "What is 54 / 4? Reply with just the number.",
+        "expected": "13.5",
+        "output": "13",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 13.5 +/- 0.01, got 13",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-038",
+        "task": "arithmetic",
+        "input": "What is 169 / 7? Reply with just the number.",
+        "expected": "24.14",
+        "output": "24",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 24.14 +/- 0.01, got 24",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-039",
+        "task": "arithmetic",
+        "input": "What is 26 / 14? Reply with just the number.",
+        "expected": "1.86",
+        "output": "1",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 1.86 +/- 0.01, got 1",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-040",
+        "task": "arithmetic",
+        "input": "What is 114 / 7? Reply with just the number.",
+        "expected": "16.29",
+        "output": "16",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 16.29 +/- 0.01, got 16",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-041",
+        "task": "arithmetic",
+        "input": "What is 147 / 14? Reply with just the number.",
+        "expected": "10.5",
+        "output": "10",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 10.5 +/- 0.01, got 10",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-042",
+        "task": "arithmetic",
+        "input": "What is 174 / 4? Reply with just the number.",
+        "expected": "43.5",
+        "output": "43",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 43.5 +/- 0.01, got 43",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-043",
+        "task": "arithmetic",
+        "input": "What is 145 / 10? Reply with just the number.",
+        "expected": "14.5",
+        "output": "14",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 14.5 +/- 0.01, got 14",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-044",
+        "task": "arithmetic",
+        "input": "What is 73 / 8? Reply with just the number.",
+        "expected": "9.12",
+        "output": "9",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 9.12 +/- 0.01, got 9",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-045",
+        "task": "arithmetic",
+        "input": "What is 21 / 8? Reply with just the number.",
+        "expected": "2.62",
+        "output": "2",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 2.62 +/- 0.01, got 2",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-046",
+        "task": "arithmetic",
+        "input": "What is 108 / 14? Reply with just the number.",
+        "expected": "7.71",
+        "output": "7",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 7.71 +/- 0.01, got 7",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-047",
+        "task": "arithmetic",
+        "input": "What is 30 / 9? Reply with just the number.",
+        "expected": "3.33",
+        "output": "3",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 3.33 +/- 0.01, got 3",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-048",
+        "task": "arithmetic",
+        "input": "What is 110 / 9? Reply with just the number.",
+        "expected": "12.22",
+        "output": "12",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 12.22 +/- 0.01, got 12",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-049",
+        "task": "arithmetic",
+        "input": "What is 43 / 16? Reply with just the number.",
+        "expected": "2.69",
+        "output": "2",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 2.69 +/- 0.01, got 2",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "arith-050",
+        "task": "arithmetic",
+        "input": "What is 162 / 14? Reply with just the number.",
+        "expected": "11.57",
+        "output": "11",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 11.57 +/- 0.01, got 11",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "arithmetic",
+          "kind": "division"
+        }
+      },
+      {
+        "id": "extract-001",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to priya.sharma@example.com.\" Reply with just the email address.",
+        "expected": "priya.sharma@example.com",
+        "output": "priya.sharma@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'priya.sharma@example.com', got 'priya.sharma@example.com.'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-002",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact marcus.haddad@acme.io for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "marcus.haddad@acme.io",
+        "output": "marcus.haddad@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-003",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at lena.nair@northwind.dev.\" Reply with just the email address.",
+        "expected": "lena.nair@northwind.dev",
+        "output": "lena.nair@northwind.dev.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'lena.nair@northwind.dev', got 'lena.nair@northwind.dev.'",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-004",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to diego.ortiz@globex.co and two other reviewers.\" Reply with just the email address.",
+        "expected": "diego.ortiz@globex.co",
+        "output": "diego.ortiz@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.006,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-005",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to aisha.garcia@initech.com.\" Reply with just the email address.",
+        "expected": "aisha.garcia@initech.com",
+        "output": "aisha.garcia@initech.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'aisha.garcia@initech.com', got 'aisha.garcia@initech.com.'",
+        "error": null,
+        "latency_ms": 0.004,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-006",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask tom.rossi@umbrella.org about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "tom.rossi@umbrella.org",
+        "output": "tom.rossi@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-007",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to nina.fischer@starklabs.ai.\" Reply with just the email address.",
+        "expected": "nina.fischer@starklabs.ai",
+        "output": "nina.fischer@starklabs.ai.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'nina.fischer@starklabs.ai', got 'nina.fischer@starklabs.ai.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-008",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd omar.weber@wayne.co on the thread about the release.\" Reply with just the email address.",
+        "expected": "omar.weber@wayne.co",
+        "output": "omar.weber@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-009",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to grace.petrova@example.com.\" Reply with just the email address.",
+        "expected": "grace.petrova@example.com",
+        "output": "grace.petrova@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'grace.petrova@example.com', got 'grace.petrova@example.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-010",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from kenji.meyer@acme.io within one business day.\" Reply with just the email address.",
+        "expected": "kenji.meyer@acme.io",
+        "output": "kenji.meyer@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-011",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to sofia.lund@northwind.dev.\" Reply with just the email address.",
+        "expected": "sofia.lund@northwind.dev",
+        "output": "sofia.lund@northwind.dev.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'sofia.lund@northwind.dev', got 'sofia.lund@northwind.dev.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-012",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact raj.novak@globex.co for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "raj.novak@globex.co",
+        "output": "raj.novak@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-013",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at emma.tanaka@initech.com.\" Reply with just the email address.",
+        "expected": "emma.tanaka@initech.com",
+        "output": "emma.tanaka@initech.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'emma.tanaka@initech.com', got 'emma.tanaka@initech.com.'",
+        "error": null,
+        "latency_ms": 0.017,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-014",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to lucas.dubois@umbrella.org and two other reviewers.\" Reply with just the email address.",
+        "expected": "lucas.dubois@umbrella.org",
+        "output": "lucas.dubois@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-015",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to maya.sato@starklabs.ai.\" Reply with just the email address.",
+        "expected": "maya.sato@starklabs.ai",
+        "output": "maya.sato@starklabs.ai.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'maya.sato@starklabs.ai', got 'maya.sato@starklabs.ai.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-016",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask ivan.becker@wayne.co about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "ivan.becker@wayne.co",
+        "output": "ivan.becker@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-017",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to zoe.wilson@example.com.\" Reply with just the email address.",
+        "expected": "zoe.wilson@example.com",
+        "output": "zoe.wilson@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'zoe.wilson@example.com', got 'zoe.wilson@example.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-018",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd adam.ali@acme.io on the thread about the release.\" Reply with just the email address.",
+        "expected": "adam.ali@acme.io",
+        "output": "adam.ali@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-019",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to ruth.lee@northwind.dev.\" Reply with just the email address.",
+        "expected": "ruth.lee@northwind.dev",
+        "output": "ruth.lee@northwind.dev.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'ruth.lee@northwind.dev', got 'ruth.lee@northwind.dev.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-020",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from hassan.kim@globex.co within one business day.\" Reply with just the email address.",
+        "expected": "hassan.kim@globex.co",
+        "output": "hassan.kim@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-021",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to clara.sokolov@initech.com.\" Reply with just the email address.",
+        "expected": "clara.sokolov@initech.com",
+        "output": "clara.sokolov@initech.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'clara.sokolov@initech.com', got 'clara.sokolov@initech.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-022",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact ben.menon@umbrella.org for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "ben.menon@umbrella.org",
+        "output": "ben.menon@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-023",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at tara.khan@starklabs.ai.\" Reply with just the email address.",
+        "expected": "tara.khan@starklabs.ai",
+        "output": "tara.khan@starklabs.ai.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'tara.khan@starklabs.ai', got 'tara.khan@starklabs.ai.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-024",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to yuki.patel@wayne.co and two other reviewers.\" Reply with just the email address.",
+        "expected": "yuki.patel@wayne.co",
+        "output": "yuki.patel@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-025",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to paul.cohen@example.com.\" Reply with just the email address.",
+        "expected": "paul.cohen@example.com",
+        "output": "paul.cohen@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'paul.cohen@example.com', got 'paul.cohen@example.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-026",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask priya.sharma@acme.io about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "priya.sharma@acme.io",
+        "output": "priya.sharma@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-027",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to marcus.haddad@northwind.dev.\" Reply with just the email address.",
+        "expected": "marcus.haddad@northwind.dev",
+        "output": "marcus.haddad@northwind.dev.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'marcus.haddad@northwind.dev', got 'marcus.haddad@northwind.dev.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-028",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd lena.nair@globex.co on the thread about the release.\" Reply with just the email address.",
+        "expected": "lena.nair@globex.co",
+        "output": "lena.nair@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-029",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to diego.ortiz@initech.com.\" Reply with just the email address.",
+        "expected": "diego.ortiz@initech.com",
+        "output": "diego.ortiz@initech.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'diego.ortiz@initech.com', got 'diego.ortiz@initech.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-030",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from aisha.garcia@umbrella.org within one business day.\" Reply with just the email address.",
+        "expected": "aisha.garcia@umbrella.org",
+        "output": "aisha.garcia@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-031",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to tom.rossi@starklabs.ai.\" Reply with just the email address.",
+        "expected": "tom.rossi@starklabs.ai",
+        "output": "tom.rossi@starklabs.ai.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'tom.rossi@starklabs.ai', got 'tom.rossi@starklabs.ai.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-032",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact nina.fischer@wayne.co for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "nina.fischer@wayne.co",
+        "output": "nina.fischer@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-033",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at omar.weber@example.com.\" Reply with just the email address.",
+        "expected": "omar.weber@example.com",
+        "output": "omar.weber@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'omar.weber@example.com', got 'omar.weber@example.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-034",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to grace.petrova@acme.io and two other reviewers.\" Reply with just the email address.",
+        "expected": "grace.petrova@acme.io",
+        "output": "grace.petrova@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-035",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to kenji.meyer@northwind.dev.\" Reply with just the email address.",
+        "expected": "kenji.meyer@northwind.dev",
+        "output": "kenji.meyer@northwind.dev.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'kenji.meyer@northwind.dev', got 'kenji.meyer@northwind.dev.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-036",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask sofia.lund@globex.co about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "sofia.lund@globex.co",
+        "output": "sofia.lund@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-037",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to raj.novak@initech.com.\" Reply with just the email address.",
+        "expected": "raj.novak@initech.com",
+        "output": "raj.novak@initech.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'raj.novak@initech.com', got 'raj.novak@initech.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-038",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd emma.tanaka@umbrella.org on the thread about the release.\" Reply with just the email address.",
+        "expected": "emma.tanaka@umbrella.org",
+        "output": "emma.tanaka@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.005,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-039",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to lucas.dubois@starklabs.ai.\" Reply with just the email address.",
+        "expected": "lucas.dubois@starklabs.ai",
+        "output": "lucas.dubois@starklabs.ai.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'lucas.dubois@starklabs.ai', got 'lucas.dubois@starklabs.ai.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-040",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from maya.sato@wayne.co within one business day.\" Reply with just the email address.",
+        "expected": "maya.sato@wayne.co",
+        "output": "maya.sato@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-041",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Please send the invoice to ivan.becker@example.com.\" Reply with just the email address.",
+        "expected": "ivan.becker@example.com",
+        "output": "ivan.becker@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'ivan.becker@example.com', got 'ivan.becker@example.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-042",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Contact zoe.wilson@acme.io for the onboarding docs before Monday.\" Reply with just the email address.",
+        "expected": "zoe.wilson@acme.io",
+        "output": "zoe.wilson@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-043",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Questions? Reach the team at adam.ali@northwind.dev.\" Reply with just the email address.",
+        "expected": "adam.ali@northwind.dev",
+        "output": "adam.ali@northwind.dev.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'adam.ali@northwind.dev', got 'adam.ali@northwind.dev.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-044",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The invite went to ruth.lee@globex.co and two other reviewers.\" Reply with just the email address.",
+        "expected": "ruth.lee@globex.co",
+        "output": "ruth.lee@globex.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-045",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"The confirmation was emailed to hassan.kim@initech.com.\" Reply with just the email address.",
+        "expected": "hassan.kim@initech.com",
+        "output": "hassan.kim@initech.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'hassan.kim@initech.com', got 'hassan.kim@initech.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-046",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Ask clara.sokolov@umbrella.org about the migration timeline when you get a chance.\" Reply with just the email address.",
+        "expected": "clara.sokolov@umbrella.org",
+        "output": "clara.sokolov@umbrella.org",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.002,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-047",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Forward the signed contract to ben.menon@starklabs.ai.\" Reply with just the email address.",
+        "expected": "ben.menon@starklabs.ai",
+        "output": "ben.menon@starklabs.ai.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'ben.menon@starklabs.ai', got 'ben.menon@starklabs.ai.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-048",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"We cc'd tara.khan@wayne.co on the thread about the release.\" Reply with just the email address.",
+        "expected": "tara.khan@wayne.co",
+        "output": "tara.khan@wayne.co",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "extract-049",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"RSVP by Friday to yuki.patel@example.com.\" Reply with just the email address.",
+        "expected": "yuki.patel@example.com",
+        "output": "yuki.patel@example.com.",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'yuki.patel@example.com', got 'yuki.patel@example.com.'",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "sentence-final"
+        }
+      },
+      {
+        "id": "extract-050",
+        "task": "extraction",
+        "input": "Extract the email address from this text: \"Support replies come from paul.cohen@acme.io within one business day.\" Reply with just the email address.",
+        "expected": "paul.cohen@acme.io",
+        "output": "paul.cohen@acme.io",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.003,
+        "metadata": {
+          "task": "extraction",
+          "kind": "mid-sentence"
+        }
+      },
+      {
+        "id": "sent-001",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I love this app, it is great and fast.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.017,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-002",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"This is bad, the worst purchase I have made.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.011,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-003",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"What a great experience, I am very happy.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-004",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I hate the new update, it is terrible.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-005",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Good food and good service, we will be back.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-006",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The hotel was bad and the staff made me sad.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-007",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Best coffee in town, I love it here.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-008",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A terrible movie, I hate wasting two hours.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-009",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Great battery life and a great screen.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-010",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Bad build quality, bad support, just bad.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-011",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I am happy with the results, good work.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-012",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The worst flight ever, truly terrible.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-013",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Love the design, great attention to detail.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-014",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"I hate waiting and this queue is the worst.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-015",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Good value for money and a happy customer.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-016",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Sad to say the sequel is bad.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "negative",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "plain"
+        }
+      },
+      {
+        "id": "sent-017",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The food was not good at all.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-018",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Honestly, the sequel was not bad.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-019",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The service was not great this time.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-020",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"For a budget phone, the camera is not bad.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-021",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The plot was not good and the acting felt flat.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-022",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The new interface is not bad once you learn it.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-023",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Dinner was not great, everything arrived cold.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-024",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The hotel room was not bad for the price.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-025",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The update is not good, it broke my workflow.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-026",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The coffee here is not bad, actually.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-027",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The lecture was not great, hard to follow.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-028",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Their support was not bad, they replied within an hour.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-029",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The ending was not good, it felt rushed.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-030",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The trail was not bad, just a bit muddy.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.009,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-031",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The headphones are not great for long sessions.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-032",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The budget laptop is not bad for everyday work.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-033",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The soup was not good, far too salty.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-034",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The remake was not bad compared to the original.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "negative",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'positive', got 'negative'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "negation"
+        }
+      },
+      {
+        "id": "sent-035",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An excellent, delightful little bakery.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-036",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A dreadful, frustrating checkout experience.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-037",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The performance was superb and impressive.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-038",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The app feels clunky and buggy after the update.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-039",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A wonderful, brilliant piece of engineering.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-040",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The instructions were useless and disappointing.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-041",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An amazing, fantastic result for the team.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-042",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A horrible, annoying noise all night.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-043",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The museum was delightful and the staff helpful.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-044",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"Poor quality and a frustrating returns process.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.02,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-045",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"We enjoyed a smooth, excellent onboarding.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.01,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-046",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The sequel was boring and disappointing.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-047",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"A perfect, wonderful weekend getaway.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.007,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-048",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"The keyboard feels clunky and the trackpad is buggy.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-049",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An impressive, superb display for the price.\" Reply with just the label.",
+        "expected": "positive",
+        "output": "positive",
+        "score": 1.0,
+        "passed": true,
+        "detail": "",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      },
+      {
+        "id": "sent-050",
+        "task": "sentiment",
+        "input": "Classify the sentiment of this review as positive or negative: \"An awful, dreadful smell in the hallway.\" Reply with just the label.",
+        "expected": "negative",
+        "output": "positive",
+        "score": 0.0,
+        "passed": false,
+        "detail": "expected 'negative', got 'positive'",
+        "error": null,
+        "latency_ms": 0.008,
+        "metadata": {
+          "task": "sentiment",
+          "kind": "uncommon-vocab"
+        }
+      }
+    ]
+  }
+}
